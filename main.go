@@ -3,7 +3,8 @@ package main
 import "fmt"
 
 func myApp()  {
-	var bookings = [] 
+	var booking [50]string;
+	booking[0] = "hello" 
 	var remainingTickets uint = 50
 
 	// name
@@ -35,7 +36,7 @@ func myApp()  {
 	fmt.Println("user Ticket is",UserTickets);
 	fmt.Println("Remaining tickets are",remainingTickets);
 
-}
+} 
 
 
 
