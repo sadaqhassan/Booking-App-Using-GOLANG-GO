@@ -3,12 +3,14 @@ package main
 import "fmt"
 
 func myApp()  {
+	var bookings = [] 
+	var remainingTickets uint = 50
+
 	// name
 	var userName string ;
 	fmt.Println("Enter Your Name :")
 	fmt.Scan(&userName)
 
-	var remainingTickets uint = 50
 	// email
 	var userEmail string ;
 	fmt.Println("Enter Your Email :")
